@@ -1,0 +1,20 @@
+[package]
+name = "fundi3_certificates"
+version = "0.1.0"
+description = "Fundi3 on-chain certificate registry (Anchor scaffold)"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "fundi3_certificates"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "0.30.1"
